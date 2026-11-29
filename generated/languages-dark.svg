@@ -23,14 +23,14 @@
 </defs>
 <rect x="24" y="60" width="312" height="8" rx="4" class="track"/>
 <g clip-path="url(#language-bar)">
-<rect x="24.00" y="60" width="106.10" height="8" fill="#f1e05a"/>
-<rect x="130.10" y="60" width="54.57" height="8" fill="#b07219"/>
+<rect x="24.00" y="60" width="106.09" height="8" fill="#f1e05a"/>
+<rect x="130.09" y="60" width="54.56" height="8" fill="#b07219"/>
 <rect x="184.66" y="60" width="41.23" height="8" fill="#3178c6"/>
-<rect x="225.89" y="60" width="34.78" height="8" fill="#f34b7d"/>
-<rect x="260.67" y="60" width="21.67" height="8" fill="#89e051"/>
-<rect x="282.34" y="60" width="15.03" height="8" fill="#3572A5"/>
-<rect x="297.38" y="60" width="10.54" height="8" fill="#41b883"/>
-<rect x="307.92" y="60" width="28.08" height="8" fill="#5c556e"/>
+<rect x="225.88" y="60" width="34.78" height="8" fill="#f34b7d"/>
+<rect x="260.66" y="60" width="21.67" height="8" fill="#89e051"/>
+<rect x="282.33" y="60" width="15.03" height="8" fill="#3572A5"/>
+<rect x="297.37" y="60" width="10.54" height="8" fill="#41b883"/>
+<rect x="307.90" y="60" width="28.10" height="8" fill="#5c556e"/>
 </g>
 <circle cx="28" cy="86.5" r="4" fill="#f1e05a"/>
 <text x="38" y="90" class="lang">JavaScript</text>
