@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 360 210" role="img" aria-labelledby="stats-title stats-desc">
 <title id="stats-title">Languages</title>
-<desc id="stats-desc">Languages used by Rafael Sampaio Tavares: TypeScript 60.4%, JavaScript 17.0%, Java 6.1%, C++ 3.9%, Python 2.9%, Shell 2.4%, CSS 1.8%, Other 5.5%.</desc>
+<desc id="stats-desc">Languages used by Rafael Sampaio Tavares: TypeScript 61.4%, JavaScript 16.9%, Java 5.9%, C++ 3.7%, Python 2.8%, Shell 2.4%, CSS 1.7%, Other 5.3%.</desc>
 <style>
   .card { fill: #101c20; stroke: #2a2638; stroke-width: 1; }
   text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -23,37 +23,37 @@
 </defs>
 <rect x="24" y="60" width="312" height="8" rx="4" class="track"/>
 <g clip-path="url(#language-bar)">
-<rect x="24.00" y="60" width="188.44" height="8" fill="#3178c6"/>
-<rect x="212.44" y="60" width="53.08" height="8" fill="#f1e05a"/>
-<rect x="265.52" y="60" width="18.98" height="8" fill="#b07219"/>
-<rect x="284.50" y="60" width="12.10" height="8" fill="#f34b7d"/>
-<rect x="296.59" y="60" width="9.06" height="8" fill="#3572A5"/>
-<rect x="305.65" y="60" width="7.62" height="8" fill="#89e051"/>
-<rect x="313.27" y="60" width="5.62" height="8" fill="#663399"/>
-<rect x="318.89" y="60" width="17.11" height="8" fill="#5c556e"/>
+<rect x="24.00" y="60" width="191.48" height="8" fill="#3178c6"/>
+<rect x="215.48" y="60" width="52.70" height="8" fill="#f1e05a"/>
+<rect x="268.18" y="60" width="18.26" height="8" fill="#b07219"/>
+<rect x="286.44" y="60" width="11.64" height="8" fill="#f34b7d"/>
+<rect x="298.08" y="60" width="8.72" height="8" fill="#3572A5"/>
+<rect x="306.80" y="60" width="7.34" height="8" fill="#89e051"/>
+<rect x="314.14" y="60" width="5.40" height="8" fill="#663399"/>
+<rect x="319.54" y="60" width="16.46" height="8" fill="#5c556e"/>
 </g>
 <circle cx="28" cy="86.5" r="4" fill="#3178c6"/>
 <text x="38" y="90" class="lang">TypeScript</text>
-<text x="172" y="90" class="pct end">60.4%</text>
+<text x="172" y="90" class="pct end">61.4%</text>
 <circle cx="192" cy="86.5" r="4" fill="#f1e05a"/>
 <text x="202" y="90" class="lang">JavaScript</text>
-<text x="336" y="90" class="pct end">17.0%</text>
+<text x="336" y="90" class="pct end">16.9%</text>
 <circle cx="28" cy="116.5" r="4" fill="#b07219"/>
 <text x="38" y="120" class="lang">Java</text>
-<text x="172" y="120" class="pct end">6.1%</text>
+<text x="172" y="120" class="pct end">5.9%</text>
 <circle cx="192" cy="116.5" r="4" fill="#f34b7d"/>
 <text x="202" y="120" class="lang">C++</text>
-<text x="336" y="120" class="pct end">3.9%</text>
+<text x="336" y="120" class="pct end">3.7%</text>
 <circle cx="28" cy="146.5" r="4" fill="#3572A5"/>
 <text x="38" y="150" class="lang">Python</text>
-<text x="172" y="150" class="pct end">2.9%</text>
+<text x="172" y="150" class="pct end">2.8%</text>
 <circle cx="192" cy="146.5" r="4" fill="#89e051"/>
 <text x="202" y="150" class="lang">Shell</text>
 <text x="336" y="150" class="pct end">2.4%</text>
 <circle cx="28" cy="176.5" r="4" fill="#663399"/>
 <text x="38" y="180" class="lang">CSS</text>
-<text x="172" y="180" class="pct end">1.8%</text>
+<text x="172" y="180" class="pct end">1.7%</text>
 <circle cx="192" cy="176.5" r="4" fill="#5c556e"/>
 <text x="202" y="180" class="lang">Other</text>
-<text x="336" y="180" class="pct end">5.5%</text>
+<text x="336" y="180" class="pct end">5.3%</text>
 </svg>
